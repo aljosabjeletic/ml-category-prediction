@@ -11,7 +11,7 @@ ml-category-prediction/
 
 │ ├── products.csv    # Raw dataset
 
-│ ├── products_cleaned.csv    # Cleaned dataset
+│ └── products_cleaned.csv    # Cleaned dataset
 
 │
 
@@ -25,7 +25,7 @@ ml-category-prediction/
 
 │ ├── products_data_analysis.ipynb    # Data cleaning & visualization
 
-│ ├── ml_model_eval.ipynb    # Model testing & evaluation
+│ └── ml_model_eval.ipynb    # Model testing & evaluation
 
 │
 
@@ -33,7 +33,7 @@ ml-category-prediction/
 
 │ ├── train_model.py    # Script for training & saving the model
 
-│ ├── test_model.py    # Script for loading & testing the model
+│ └── test_model.py    # Script for loading & testing the model
 
 │
 
