@@ -8,12 +8,16 @@ This project demonstrates how to build a machine learning model that classifies 
 ml-category-prediction/
 |
 │── ml_data/
+
 │ ├── products.csv    # Raw dataset
+
 │ ├── products_cleaned.csv    # Cleaned dataset
+
 │
 │── model/
 │ └── category_label_model.pkl    # Trained model (ignored in .gitignore, keeping folder with .gitkeep to prevent errors)
 │
+
 │── notebooks/
 │ ├── products_data_analysis.ipynb    # Data cleaning & visualization
 │ ├── ml_model_eval.ipynb    # Model testing & evaluation
