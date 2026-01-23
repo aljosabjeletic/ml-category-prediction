@@ -6,7 +6,7 @@ This project demonstrates how to build a machine learning model that classifies 
 ### 📂 - Project Structure
 
 ml-category-prediction/
-|
+
 │── ml_data/
 
 │ ├── products.csv    # Raw dataset
@@ -14,21 +14,33 @@ ml-category-prediction/
 │ ├── products_cleaned.csv    # Cleaned dataset
 
 │
+
 │── model/
+
 │ └── category_label_model.pkl    # Trained model (ignored in .gitignore, keeping folder with .gitkeep to prevent errors)
+
 │
 
 │── notebooks/
+
 │ ├── products_data_analysis.ipynb    # Data cleaning & visualization
+
 │ ├── ml_model_eval.ipynb    # Model testing & evaluation
+
 │
+
 │── src_train/
+
 │ ├── train_model.py    # Script for training & saving the model
+
 │ ├── test_model.py    # Script for loading & testing the model
+
 │
-|
+
 │── .venv/    # Virtual environment (ignored in .gitignore)
+
 │── requirements.txt
+
 │── README.md
 
 
